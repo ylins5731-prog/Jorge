@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt - br">
+<head>
+ <meta charset="UTF - 8" />
+ <title>Monitoramento em Tempo Real — Sensor Virtual</title>
+ <style>
+ html, body { margin: 0; padding: 0; overflow: hidden; background: #17192B; }
+ #renderCanvas { width: 100vw; height: 100vh; touch-action: none; }
+ #painel {
+ position: absolute; top: 20px; left: 20px;
+ font-family: Arial, sans - serif; color: white;
+ background: rgba(0,0,0,0.5); padding: 16px 22px; border-radius: 8px;
+ }
+ #valor { font-size: 42px; font-weight: bold; }
+ #status { font-size: 16px; opacity: 0.8; }
+ </style>
+</head>
+<body>
+ <canvas id="renderCanvas"></canvas>
+ <div id="painel">
+ <div id="valor"> -- </div>
+ <div id="status">Aguardando leitura...</div>
+ </div>
+ <script type="module" src="/src/main.js"></script>
+</body>
+</html>
